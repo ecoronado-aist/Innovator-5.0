@@ -12,7 +12,7 @@ For an optional local preview, run `python -m http.server 8766 --directory innov
 
 ## Update the content
 
-- `index.html`: homepage text, pathway durations, research journeys, outcomes, FAQ and contact details.
+- `index.html`: homepage text, programme boundaries (`#programme-boundaries`), pathway durations, research journeys, outcomes, FAQ and contact details. The boundaries section explains Innovator 5.0’s commitments without making claims about another programme’s practices.
 - `student-guide.html`: eligibility, pathway comparison, research journey, curriculum, mentoring, publication, design competitions, graduate-study connections, costs and inquiry process. Keep shared facts aligned with the homepage. There is no build or generated copy to synchronise.
 - `assets/hub.css`: this site’s layout, typography, responsive rules and Material Red accents.
 - `assets/heart-base.css`: a snapshot of HEART’s shared visual foundation. It is local to this folder, so later HEART changes will not silently alter this site.

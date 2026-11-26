@@ -43,10 +43,45 @@ input:focus-visible, textarea:focus-visible, select:focus-visible, summary:focus
 .mission-points li { margin-bottom: 20px; padding-left: 5px; font: inherit; }
 .mission-points li:last-child { margin-bottom: 0; }
 .mission-points li::marker { color: var(--red); }
+.framework-figure { margin-block: 42px 0; }
+.framework-figure img { width: 100%; height: auto; }
+.framework-figure figcaption { color: var(--body); font-size: 14px; line-height: 1.6; text-align: center; margin-top: 16px; }
+.framework-timeline { list-style: none; margin: 45px auto 0; padding: 0; max-width: 1100px; }
+.framework-timeline > li { display: grid; grid-template-columns: 200px minmax(0,1fr); gap: 55px; position: relative; padding-bottom: 38px; }
+.framework-timeline > li::before { content: ""; position: absolute; left: 224px; top: 14px; bottom: -14px; width: 1px; background: #e4b4b4; }
+.framework-timeline > li::after { content: ""; position: absolute; left: 219px; top: 8px; width: 11px; height: 11px; border: 2px solid var(--red); background: #fff; border-radius: 50%; }
+.framework-timeline > li:last-child { padding-bottom: 0; }
+.framework-timeline > li:last-child::before { display: none; }
+.timeline-date { margin: 0; font-size: 15px; font-weight: 600; line-height: 1.7; color: var(--red); padding-top: 1px; }
+#main .timeline-entry h3 { font-size: 24px; margin: 0 0 10px; }
+.timeline-entry > p { font-size: 17px; line-height: 1.75; margin: 0; }
+.timeline-links { display: flex; flex-wrap: wrap; gap: 10px 25px; margin-top: 14px; font-size: 15px; }
+.timeline-status { display: block; color: var(--body); font-size: 14px; font-weight: 400; margin-top: 5px; }
+.history-work { max-width: 1100px; margin: 42px auto 0; padding-top: 30px; border-top: 1px solid var(--line); }
+.history-work-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+.history-work-grid article { padding-left: 22px; border-left: 2px solid var(--red); }
+#main .history-work-grid h4 { font-size: 21px; margin: 0 0 12px; }
+.history-work-grid ul { margin: 0; padding-left: 20px; color: var(--body); font-size: 17px; }
+.history-work-grid li { margin-bottom: 5px; }
+.history-work-grid li::marker { color: var(--red); }
+.history-work-grid p { margin: 0; font-size: 17px; }
+@media (max-width: 767px) {
+  .history-work-grid { grid-template-columns: 1fr; gap: 27px; }
+  .framework-timeline { margin-top: 30px; }
+  .framework-timeline > li { grid-template-columns: 1fr; gap: 9px; padding-left: 29px; padding-bottom: 31px; }
+  .framework-timeline > li::before { left: 5px; }
+  .framework-timeline > li::after { left: 0; }
+  #main .timeline-entry h3 { font-size: 22px; }
+  .timeline-status { display: inline; margin-left: 12px; }
+}
 .context-note { font-size: 14px; line-height: 1.65; color: #62626c; }
 .section-heading { display: grid; grid-template-columns: 1.3fr 1fr; align-items: end; gap: 90px; margin-bottom: 35px; }
 .section-heading h2 { margin-bottom: 0 !important; }
 .section-heading > p { margin-bottom: 2px; }
+.boundary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 50px; }
+.boundary-grid article { border-top: 2px solid var(--red); padding-top: 23px; }
+#main .boundary-grid h3 { color: #000; font-size: 24px; line-height: 1.3; }
+.boundary-grid p { margin: 0; font-size: 17px; }
 .pathway-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
 .pathway-card { padding: 34px; border: 1px solid #d8d8dc; border-radius: 22px; display: flex; flex-direction: column; align-items: flex-start; }
 .pathway-card.residency { border-top: 4px solid var(--red); padding-top: 31px; }
@@ -139,6 +174,7 @@ details p { padding-right: 20px; font-size: 16px; }
   #main > section { padding-block: 55px; }
   #main > .hub-hero { padding-top: 35px; padding-bottom: 26px; }
   .hero-heading, .split-section, .section-heading, .pathway-grid, .research-grid, .join-grid { grid-template-columns: 1fr; gap: 25px; }
+  .boundary-grid { grid-template-columns: 1fr; gap: 28px; }
   .hero-heading { margin-bottom: 28px; }
   .hub-hero h1 { font-size: clamp(40px,8.3vw,58px); }
   .hub-subtitle { font-size: 23px; }

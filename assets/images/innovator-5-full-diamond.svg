@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1260" role="img" aria-labelledby="title desc">
+  <title id="title">The Full Diamond: an integrated research methodology</title>
+  <desc id="desc">Transparent Full Diamond with the six Innovator 5.0 Table 2 competency groups mapped to relevant regions. Discover: empathy and active listening. Define: critical, systems and creative thinking. Develop: AI and robotics, technological literacy and system design. Evaluate: user experience and responsiveness. Human–AI co-creation: AI literacy, Agentic AI, prompt engineering and critical evaluation of AI outputs. Inclusion: communication and leadership. Reflexive Anticipation: futures thinking, ethical reflection and anticipation. Responsible Action: publication in international robotics conferences and journals, design guidelines, policies, open-source software. Shared self-efficacy: curiosity, flexibility, resilience, self-awareness and lifelong learning. Skill placement is a diagram adaptation of https://www.mdpi.com/2227-7102/16/11/1886.</desc>
+  <path d="M230 410V952Q230 980 258 980H800Z" fill="none" />
+  <path d="M1370 410V952Q1370 980 1342 980H800Z" fill="none" />
+  <path d="M230 410 520 120V700Z" fill="none" />
+  <path d="m520 120 280 290-280 290Z" fill="none" />
+  <path d="m800 410 280-290v580Z" fill="none" />
+  <path d="m1080 120 290 290-290 290Z" fill="none" />
+  <path d="m520 120 280-50 280 50-280 290Z" fill="none" />
+  <path d="m800 410 280 290-280 280-280-280Z" fill="none" />
+  <g fill="none" stroke="#c62828" stroke-width="2" stroke-linejoin="round" stroke-opacity=".5">
+    <path d="M230 410 520 120 800 70 1080 120 1370 410 800 980Z" fill="none" />
+    <path d="M520 120V700L800 410 1080 700V120M520 120 800 410 1080 120" fill="none" />
+    <path d="M230 410V952Q230 980 258 980H1342Q1370 980 1370 952V410" stroke-opacity=".5" fill="none" />
+  </g>
+  <g fill="none" stroke="#c62828" stroke-opacity=".5" stroke-width="1.8">
+    <rect x="15" y="72" width="180" height="100" rx="24" fill="none" />
+    <rect x="1405" y="72" width="180" height="100" rx="24" fill="none" />
+    <rect x="15" y="990" width="195" height="118" rx="24" fill="none" />
+    <rect x="1390" y="990" width="195" height="118" rx="24" fill="none" />
+  </g>
+  <g stroke="#c62828" stroke-opacity=".5" stroke-width="2" stroke-dasharray="4 8">
+    <path d="M105 194v770" fill="none" />
+    <path d="M1495 194v770" fill="none" />
+  </g>
+  <g fill="none" font-family="Inter, Segoe UI, Noto Sans JP, Yu Gothic, Meiryo, sans-serif">
+    <g text-anchor="middle" font-size="27" font-weight="700">
+      <text x="105" y="115" fill="#000000">Social</text>
+      <text x="105" y="148" fill="#000000">issue</text>
+      <text x="1495" y="134" fill="#000000">Solution</text>
+    </g>
+    <g text-anchor="middle" font-size="22" font-weight="600">
+      <text x="112" y="1024" fill="#000000">Unclear social</text>
+      <text x="112" y="1053" fill="#000000">or application</text>
+      <text x="112" y="1082" fill="#000000">need</text>
+      <text x="1487" y="1038" fill="#000000">Real-world</text>
+      <text x="1487" y="1070" fill="#000000">implementation</text>
+    </g>
+    <text x="800" y="166" text-anchor="middle" font-size="32" font-weight="700" fill="#000000">Human–AI Co-Creation</text>
+    <g text-anchor="middle" font-size="22">
+      <text x="800" y="211" fill="#51515a">AI literacy</text>
+      <text x="800" y="241" fill="#51515a">Agentic AI</text>
+      <text x="800" y="271" fill="#51515a">Prompt engineering</text>
+      <text x="800" y="301" fill="#51515a">Critical evaluation</text>
+      <text x="800" y="331" fill="#51515a">of AI outputs</text>
+    </g>
+    <g text-anchor="middle" font-size="32" font-weight="700">
+      <text x="405" y="367" fill="#000000">Discover</text>
+      <text x="635" y="367" fill="#000000">Define</text>
+      <text x="965" y="367" fill="#000000">Develop</text>
+      <text x="1195" y="367" fill="#000000">Evaluate</text>
+    </g>
+    <g font-size="21">
+      <text x="300" y="411" fill="#51515a">Empathy and</text>
+      <text x="300" y="443" fill="#51515a">active listening</text>
+      <text x="540" y="400" fill="#51515a">Critical thinking,</text>
+      <text x="540" y="432" fill="#51515a">systems thinking and</text>
+      <text x="540" y="464" fill="#51515a">creative thinking</text>
+    </g>
+    <g text-anchor="middle" font-size="21">
+      <text x="975" y="411" font-size="21" fill="#51515a">AI and robotics,</text>
+      <text x="975" y="443" font-size="21" fill="#51515a">technological literacy</text>
+      <text x="975" y="475" font-size="21" fill="#51515a">and system design</text>
+    </g>
+    <g font-size="21">
+      <text x="1110" y="425" fill="#51515a">User experience</text>
+      <text x="1110" y="458" fill="#51515a">and responsiveness</text>
+    </g>
+    <g text-anchor="middle" font-size="32" font-weight="700">
+      <text x="800" y="586" fill="#000000">Inclusion,</text>
+      <text x="800" y="626" fill="#000000">Engagement and</text>
+      <text x="800" y="666" fill="#000000">Empowerment</text>
+    </g>
+    <g text-anchor="middle" font-size="22">
+      <text x="800" y="721" fill="#51515a">Communication and</text>
+      <text x="800" y="754" fill="#51515a">leadership</text>
+    </g>
+    <g text-anchor="middle" font-size="32" font-weight="700">
+      <text x="375" y="725" fill="#000000">Reflexive</text>
+      <text x="375" y="765" fill="#000000">Anticipation</text>
+      <text x="1230" y="725" fill="#000000">Responsible</text>
+      <text x="1230" y="765" fill="#000000">Action</text>
+    </g>
+    <g font-size="22">
+      <text x="285" y="815" fill="#51515a">Futures thinking,</text>
+      <text x="285" y="847" fill="#51515a">ethical reflection and</text>
+      <text x="285" y="879" fill="#51515a">anticipation</text>
+      <text x="1110" y="805" fill="#51515a" font-size="21">
+        <tspan x="1110" y="805">Publication in</tspan>
+        <tspan x="1110" y="833">international robotics</tspan>
+        <tspan x="1110" y="861">conferences and journals,</tspan>
+      </text>
+      <text x="1110" y="899" fill="#51515a" font-size="21">design guidelines,</text>
+      <text x="1110" y="931" fill="#51515a" font-size="21">policies,</text>
+      <text x="1110" y="963" fill="#51515a" font-size="21">open-source software</text>
+    </g>
+  </g>
+  <g id="shared-self-efficacy" font-family="Inter, Segoe UI, Noto Sans JP, Yu Gothic, Meiryo, sans-serif" text-anchor="middle">
+    <rect x="230" y="1010" width="1140" height="220" rx="22" fill="none" stroke="#c62828" stroke-opacity=".5" stroke-width="2" />
+    <text x="800" y="1060" font-size="30" font-weight="700" fill="#000000">Self-efficacy skills</text>
+    <text x="800" y="1120" font-size="22" fill="#51515a">Curiosity, flexibility and resilience,</text>
+    <text x="800" y="1160" font-size="22" fill="#51515a">self-awareness and lifelong learning</text>
+  </g>
+</svg>
