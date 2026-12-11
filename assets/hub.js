@@ -145,10 +145,7 @@ if (journeyTabs) {
   journeyTabs.hidden = false;
 }
 
-const printGuide = document.getElementById('print-guide');
-if (printGuide) {
-  printGuide.hidden = false;
-  printGuide.addEventListener('click', () => window.print());
+if (document.getElementById('guide-title')) {
   let printDetails = [];
   window.addEventListener('beforeprint', () => {
     printDetails = [...document.querySelectorAll('details')].map(detail => [detail, detail.open]);
