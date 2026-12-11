@@ -532,3 +532,17 @@ select { appearance: none; padding-right: 38px; background-image: url("data:imag
 .guarantee-template > :first-child { margin-top: 0; }
 .guarantee-template > :last-child { margin-bottom: 0; }
 .document-note { padding-inline-start: 1rem; border-inline-start: 3px solid var(--red); }
+
+.background-panels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, max(23rem, 35%)), 1fr));
+  gap: clamp(1rem, 3vw, 2rem);
+  margin-block-start: 2rem;
+}
+.background-panels .background-frontier { grid-column: 1 / -1; }
+.background-panels article {
+  padding: clamp(1.25rem, 3vw, 2.25rem);
+  background: #f6f6f7;
+  border-top: 3px solid var(--red);
+}
+.background-panels article p:last-child { margin-bottom: 0; }
