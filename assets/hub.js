@@ -257,3 +257,56 @@ document.querySelectorAll('.student-story[data-media-kind]').forEach(story => {
   placeholder.hidden = true;
   container.append(media);
 });
+
+const stories = document.getElementById('story-carousel');
+if (stories) {
+  const slides = Array.from(stories.querySelectorAll('.student-story'));
+  const controls = stories.querySelector('.story-navigation');
+  const [previous, next] = controls.querySelectorAll('button');
+  const status = controls.querySelector('[role="status"]');
+  const narrow = window.matchMedia('(max-width: 767px)');
+  let current = 0;
+
+  function showStory(index) {
+    const count = Math.min(slides.length, narrow.matches ? 1 : 2);
+    const lastStart = slides.length - count;
+    current = Math.max(0, Math.min(index, lastStart));
+    slides.forEach((slide, i) => { slide.hidden = i < current || i >= current + count; });
+    previous.disabled = current === 0;
+    next.disabled = current === lastStart;
+    controls.hidden = lastStart === 0;
+    status.textContent = count === 1
+      ? `Story ${current + 1} of ${slides.length}`
+      : `Stories ${current + 1}–${current + count} of ${slides.length}`;
+  }
+
+  if (slides.length > 1) {
+    previous.addEventListener('click', () => showStory(current - 1));
+    next.addEventListener('click', () => showStory(current + 1));
+    showStory(0);
+    narrow.addEventListener('change', () => showStory(current));
+  }
+}
+
+const carousel = document.querySelector('.experience-carousel');
+
+if (carousel) {
+  const slides = [...carousel.querySelectorAll('.experience-slide')];
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let current = 0;
+  let timer;
+
+  function updateRotation() {
+    clearInterval(timer);
+    if (reducedMotion.matches || document.hidden || slides.length < 2) return;
+    timer = setInterval(() => {
+      slides[current].hidden = true;
+      current = (current + 1) % slides.length;
+      slides[current].hidden = false;
+    }, 10000);
+  }
+
+  reducedMotion.addEventListener('change', updateRotation);
+  document.addEventListener('visibilitychange', updateRotation);
+  updateRotation();
+}

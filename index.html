@@ -15,22 +15,27 @@
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="home-wrap header-top">
-    <a class="brand" href="#home" aria-label="Innovator 5.0 Hub home">
+    <a class="brand" href="index.html" aria-label="Innovator 5.0 Hub home">
       <img src="assets/images/aist-logo.gif" alt="AIST" width="104" height="41">
       <span class="brand-copy"><strong>INNOVATOR 5.0</strong><small>People. Planet. Possibility.</small></span>
     </a>
-    <div class="header-actions"><a class="header-guide" href="student-guide.html">Student guide</a><button class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button></div>
+    <div class="header-actions"><button class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button></div>
+    <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+      <ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="student-guide.html">Student guide</a></li><li><a href="publication.html">Publications</a></li><li><a href="timeline.html">Timeline</a></li></ul>
+    </nav>
   </div>
-  <nav class="site-nav home-wrap" id="site-navigation" aria-label="Main navigation">
-    <ul><li><a href="#mission">Why Innovator 5.0</a></li><li><a href="#pathways">Research stays</a></li><li><a href="#experience">The experience</a></li><li><a href="#publications">Publications</a></li><li><a href="#success-stories">Success stories</a></li><li><a href="student-guide.html">Plan your stay</a></li></ul>
-  </nav>
 </header>
 <main id="main">
   <section class="hub-hero" id="home" aria-labelledby="hero-title">
     <div class="home-wrap">
       <div class="hero-composition">
-        <div class="hero-statement"><p class="kicker">Research stays in Japan</p><h1 id="hero-title">Innovator 5.0</h1><p class="hero-deck">Sustainable &amp; People-Centric AI and Robotics Research &amp; Innovation Program</p><p>Lead responsible AI and robotics research, from identifying a problem that matters to evaluating how well your ideas meet people&rsquo;s needs or improve their quality of life.</p><div class="intro-actions"><a class="pill primary" href="student-guide.html">Student Guide</a></div></div>
-        <div class="hero-visual"><figure><img src="assets/images/research-exchange.jpg" alt="Researchers exchanging ideas around a robotics research poster at AIST" width="1280" height="853" fetchpriority="high"><figcaption>Ideas grow through exchange.</figcaption></figure><div class="hero-output"><strong>Publish meaningful research.<br>Enter design competitions.<br>Build academic connections.</strong></div></div>
+        <div class="hero-statement"><h1 id="hero-title">Innovator 5.0</h1><p class="hero-deck">A research, education, innovation and governance framework for responsible, sustainable, and people-centric AI and robotics.</p><div class="intro-actions"><a class="pill primary" href="student-guide.html">Student Guide</a></div></div>
+        <div class="hero-visual experience-carousel" role="region" aria-roledescription="carousel" aria-label="Student experiences">
+          <figure class="experience-slide"><img src="assets/images/top/ex1.jpg" alt="People gathered around a handheld controller and a robot" fetchpriority="high"></figure>
+          <figure class="experience-slide" hidden><img src="assets/images/top/ex2.jpg" alt="A tabletop robot beside a monitor and a visitor holding a phone"></figure>
+          <figure class="experience-slide" hidden><img src="assets/images/top/ex3.jpg" alt="A presenter speaking with visitors beside a robotics poster"></figure>
+          <figure class="experience-slide" hidden><img src="assets/images/top/ex4.jpg" alt=""></figure>
+        </div>
       </div>
       <div class="programme-facts">
         <div><h3>Flexible Duration</h3><p class="feature-summary">Short stay: <strong>2–3 months</strong><br>Long stay: <strong>Over 3 months</strong></p></div>
@@ -43,21 +48,19 @@
   <section id="mission" aria-labelledby="mission-title">
     <div class="home-wrap">
 
-      <h2 id="mission-title">Why are technical skills in physical AI not enough?</h2>
+      <h2 id="mission-title">Why does physical AI need responsible leaders?</h2>
       <div class="background-panels">
         <article>
-          <h3>Growing concerns about physical AI</h3>
-          <p>Generative AI, physical AI and agentic robotics open new possibilities while introducing risks for society and the planet. Technology is not neutral: its impacts are shaped by the choices of those who design and develop it.</p>
-          <p>Researchers and the people affected should decide together which problems deserve attention and whether AI or robotics can help.</p>
+          <h3>Who decides what to build?</h3>
+          <p>Design choices shape how AI and robots affect people and the planet. Researchers and the people affected should decide together which problems matter and whether technology can help.</p>
         </article>
         <article>
-          <h3>The need for responsible leaders in the age of AI</h3>
-          <p>As AI tools make it easier to write code, train models and integrate software with physical robots, the next generation of professionals needs skills that extend beyond technical proficiency and AI literacy.</p>
-          <p>Responsible leaders ask who benefits from a technology and who may bear its costs, questioning techno-determinist assumptions. When evidence shows that AI or robotics is causing social or environmental harm, they act to address it and change course.</p>
+          <h3>Who benefits, and who bears the costs?</h3>
+          <p>AI tools make robots easier to build. Responsible leaders ask who gains, look for evidence of social or environmental harm, and change course when needed.</p>
         </article>
         <article class="background-frontier">
-          <h3>The next frontier in physical AI: prioritising human dignity, rights and quality of life</h3>
-          <p>AI safety, reliable robot control and accurate recognition are baseline requirements for physical AI. To earn social acceptance and contribute to a sustainable future, these systems must respect human dignity, protect privacy and the right to work, and improve people&rsquo;s quality of life.</p>
+          <h3>What should physical AI protect?</h3>
+          <p>Robots must operate safely, move reliably and recognise accurately what they encounter. Their design should also respect dignity, protect privacy and the right to work, and improve quality of life.</p>
         </article>
       </div>
     </div>
@@ -65,150 +68,160 @@
 
   <section id="about-innovator" aria-labelledby="about-innovator-title">
     <div class="home-wrap">
-      <h2 id="about-innovator-title">What is<br>Innovator 5.0?</h2>
-      <p>Innovator 5.0 is a research and learning framework for sustainable, people-centric AI and robotics. Its international, English-led research stays bring science, engineering, design and responsible innovation into a single project.</p>
+      <h2 id="about-innovator-title">What will you learn in Innovator 5.0?</h2>
+      <p>Innovator 5.0 equips students and early-career research leaders with the skills and critical mindset to address complex, evolving social and industrial challenges. They learn to weigh the benefits and risks of AI and robotics and evaluate how a physical AI solution could help or harm people and ecosystems.</p>
+      <p><strong>By the end of your research stay, you will be able to:</strong></p>
       <div class="background-panels">
-        <article><h3>Building the next generation of leaders</h3>
-          <p>Students build autonomy, confidence and critical thinking by leading research on complex social problems. They co-design with AI and affected communities to propose sustainable solutions.</p>
-        </article>
-        <article>
-          <h3>Contributing to society</h3>
-          <p>Students test ideas that address social needs, examine who benefits and who bears hidden costs, and propose guidelines for ethical and socially responsible AI and robotics.</p>
-        </article>
+        <article><h3>Explain capabilities and limits</h3><p>Explain how physical AI and agentic robotics systems perceive, make decisions and act. Identify where they can fail and where human oversight is needed.</p></article>
+        <article><h3>Evaluate performance and human impact</h3><p>Select benchmarks and evaluation methods that fit your research question. Assess technical performance alongside safety, usability and people&rsquo;s control over the system.</p></article>
+        <article><h3>Identify opportunities for people-centric innovation</h3><p>Recognise where AI or robotics could create social or business value. Investigate who would benefit, who might bear the costs and what evidence would justify pursuing the idea.</p></article>
+        <article><h3>Lead responsible co-design</h3><p>Bring people with different experiences into project decisions. Use AI to explore alternatives, and work with stakeholders to set priorities and decide what to build, test or change.</p></article>
+        <article><h3>Analyse opportunities and risks in context</h3><p>Analyse the political, economic, social, technological, environmental, legal and ethical factors that could shape an AI or robotics project. Identify which findings should change the design.</p></article>
+        <article><h3>Design for agency and inclusion</h3><p>Apply design thinking, futures thinking, critical thinking and systems thinking to explore alternatives with people whose perspectives are often overlooked (e.g., migrants and young people).</p></article>
       </div>
     </div>
-    <figure class="home-wrap framework-figure" aria-labelledby="full-diamond-title">
-      <h3 id="full-diamond-title">The Full Diamond framework for responsible innovation in physical AI and agentic robotics: student activities and skills gained</h3>
-      <a href="assets/images/innovator-5-full-diamond.svg" aria-label="Open the Full Diamond diagram at full size"><img src="assets/images/innovator-5-full-diamond.svg" alt="The Full Diamond framework: Discover, Define, Develop and Evaluate, supported by human–AI co-creation, inclusion, reflexive anticipation and responsible action." width="1600" height="1260" loading="lazy"></a>
-
-    </figure>
   </section>
+
+  <section id="how-you-learn" aria-labelledby="full-diamond-title">
+    <div class="home-wrap framework-figure">
+      <h2 id="full-diamond-title">How will you learn in Innovator 5.0?</h2>
+      <p>The Full Diamond combines science, engineering, design and responsible innovation. Students frame a research question with the people affected and use AI as a tool to co-design and test alternatives. Together, they consider potential social and environmental consequences and revise the design to reduce risks.</p>
+      <a href="assets/images/innovator-5-full-diamond.svg" aria-label="Open the Full Diamond diagram at full size"><img src="assets/images/innovator-5-full-diamond.svg" alt="The Full Diamond framework: Discover, Define, Develop and Evaluate, supported by human–AI co-creation, inclusion, reflexive anticipation and responsible action." width="1600" height="1138" loading="lazy"></a>
+
+    </div>
+  </section>
+
+  <section id="outcomes" aria-labelledby="outcomes-title"><div class="home-wrap">
+    <h2 id="outcomes-title">What can you achieve in Innovator 5.0?</h2>
+    <div class="recognition-grid">
+      <article><h3>Publish in robotics conferences and journals</h3><p>Work with your mentor to turn your findings into a paper for a robotics conference or journal. Choose a venue that fits your contribution and prepare the manuscript for peer review.</p></article>
+      <article><h3>Participate in robot design competitions</h3><p>Develop a prototype and a competition entry that shows who the robot is for, how it works and what you learned from testing it.</p></article>
+      <article><h3>Explore a master&rsquo;s or PhD in Japan</h3><p>Use your project to identify research groups at Japanese universities and discuss a possible graduate research topic with potential supervisors.</p></article>
+    </div>
+  </div></section>
 
 
 
   <section id="programme-boundaries" aria-labelledby="boundaries-title">
     <div class="home-wrap">
-      <div class="section-heading"><div><h2 id="boundaries-title">How does Innovator 5.0 differ from traditional technical training?</h2></div></div>
-      <div class="boundary-grid">
-        <div class="comparison-header"><h3>Traditional technical training</h3><span aria-hidden="true"></span><h3>Innovator 5.0</h3></div>
-        <div class="comparison-pair"><article><h4>Mentor-defined tasks</h4><p>Often starts with a well-defined manipulation or computer-vision task set by a mentor. Examples include folding clothes, assembling a box with a dual-arm robot, solving a Rubik&#39;s Cube with a robotic hand, detecting or tracking objects, estimating object poses, and segmenting images.</p></article><span class="comparison-arrow" aria-hidden="true">→</span><article><h4>Problem-led research</h4><p>Begins with a complex social or industrial problem, such as making factory work safer and more accessible, supporting older adults living independently, or addressing loneliness among young people and sedentary behavior. The student and mentor shape a novel research direction around it.</p></article></div>
-        <div class="comparison-pair"><article><h4>Data collection and preparation</h4><p>Often involves time-consuming, repetitive manual work, including collecting data, building datasets, and labeling examples.</p></article><span class="comparison-arrow" aria-hidden="true">→</span><article><h4>Focused foundational training</h4><p>Includes a concise introduction to Physical AI, then uses technical methods in service of the research question instead of centring the experience on routine data preparation.</p></article></div>
-        <div class="comparison-pair"><article><h4>Demonstration hardware and teleoperation</h4><p>May involve building custom artifacts and grippers for human demonstrations, such as <a href="https://umi-gripper.github.io/">UMI</a>, or setting up teleoperation systems such as <a href="https://wuphilipp.github.io/gello_site/">GELLO</a> and <a href="https://tonyzhaozh.github.io/aloha/">ALOHA</a> to gather data for training VLMs or world action models.</p></article><span class="comparison-arrow" aria-hidden="true">→</span><article><h4>Technology selected for the problem</h4><p>May explore agentic robotics, social robotics, human–robot interaction, or human–robot collaboration when these approaches fit the research direction.</p></article></div>
-        <div class="comparison-pair"><article><h4>Technical artifacts as main outputs</h4><p>Typical outputs include code, datasets, demonstrations, and performance results, often shared through GitHub or Hugging Face.</p></article><span class="comparison-arrow" aria-hidden="true">→</span><article><h4>Research contributions</h4><p>Outputs can include research articles, design guidelines, policy recommendations, refined theories, and new insights. Code and datasets can support these contributions.</p></article></div>
-        <div class="comparison-pair"><article><h4>Primarily technical skills</h4><p>Develops technical capabilities in areas such as robot programming, data workflows, and system evaluation.</p></article><span class="comparison-arrow" aria-hidden="true">→</span><article><h4>Broader capabilities</h4><p>Develops technical skills alongside Human–AI co-creation, cognitive, social, self-efficacy, and responsible innovation skills.</p></article></div>
+<h2 id="boundaries-title">How is Innovator 5.0 different?</h2>
+      <div class="comparison-scroll" role="region" aria-label="Research training comparison" tabindex="0"><table class="pathway-comparison"><thead><tr><th scope="col">Aspect</th><th scope="col">Traditional technical internship</th><th scope="col">Innovator 5.0</th></tr></thead><tbody>
+        <tr><th scope="row">Who defines the problem?</th><td>The host or supervisor sets the technical challenge and research plan. Students investigate a question within that scope.</td><td>Students help frame a question around a social or industrial need. The inquiry is driven by social value, with input from people who experience the problem.</td></tr>
+        <tr><th scope="row">What do students do?</th><td>Students may extend a method tested by previous students, collect and label data, tune models, or compare performance in simulation and on robots.</td><td>Students may lead a design workshop, co-design a prototype and test it with users. Feedback helps them decide what to automate, what people should control and what to redesign.</td></tr>
+        <tr><th scope="row">What do students produce?</th><td>Outputs may include a dataset, trained model or code repository, alongside benchmark results and instructions for reproducing them.</td><td>Outputs range from an early prototype to tested robot hardware, applications or services. Findings may yield design guidelines, AI governance recommendations or new questions about human&ndash;robot interaction.</td></tr>
+        <tr><th scope="row">Who decides how the work is used?</th><td>The host or supervisor may retain authority over how the lab uses the data students collect, the methods they refine and the models they train.</td><td>Students, professors, hosts and participating stakeholders act as co-designers and co-researchers. They share authority over the final outputs and how those outputs are used.</td></tr>
+        <tr><th scope="row">How do students gain recognition?</th><td>Students contribute to the lab&rsquo;s research. Their individual work may be visible through contributor credit on a dataset or repository, a demonstration, or authorship on a paper.</td><td>Students who lead the research and writing can submit a first-author paper to a robotics conference or journal. Design competitions offer another way to present an original contribution.</td></tr>
+        <tr><th scope="row">What do students learn?</th><td>Students build physical AI literacy by preparing training data, running experiments and evaluating how reliably a robot performs a defined task.</td><td>Students build physical AI literacy and practise project leadership. They learn to judge whether an application meets a real need, where it can create business value and how to mitigate social and environmental risks.</td></tr>
+      </tbody></table></div>
+      <h3 class="framing-examples-title">Examples</h3>
+      <div class="background-panels" role="group" aria-label="Problem framing examples from published research">
+        <article>
+          <h4>Traditional technical internship</h4>
+          <p><strong>What can we teach a robot to do?</strong> The goal is to teach robots a human-like skill that transfers across tasks and robot body types. Success depends on demonstrating generalisation across tasks and outperforming baseline methods on benchmarks. However, questions remain: who needs the skill, where would it help, and what risks could it pose?</p>
+          <p><strong>Examples from the literature</strong></p>
+          <p><a href="https://arxiv.org/abs/2402.10329">Learning from demonstrations</a> &mdash; Can skills recorded with handheld grippers transfer to different robots?</p>
+          <p><a href="https://www.sciencedirect.com/science/article/abs/pii/S0921889024002884">Learning through touch</a> &mdash; Can a robot hand use tactile feedback and reinforcement learning to manipulate a slender cylinder?</p>
+        </article>
+        <article>
+          <h4>Innovator 5.0</h4>
+          <p><strong>Who needs help, and what would help them?</strong> A need sets the research question. General-purpose or adaptive robots can be integrated if they meet a clear social need and the people affected find their use acceptable. Success depends on whether the application improves people&rsquo;s quality of life in ways they value, such as better health, higher income or greater motivation.</p>
+          <p><strong>Examples from the literature</strong></p>
+          <p><a href="https://dl.acm.org/doi/epdf/10.1145/3706122">Ommie and anxiety</a> &mdash; Could a robot guide people experiencing anxiety through slow breathing using touch and sound?</p>
+          <p><a href="https://www.sciencedirect.com/science/article/abs/pii/S0360835224003292">Co-design with factory workers</a> &mdash; Which tasks would workers like a robot to help with, and how would they like to direct it?</p>
+        </article>
+      </div>
+      <blockquote class="framing-motto">A solution for everyone and everything can end up solving nothing for anyone.</blockquote>
+      <h3 id="one-size-title">Why one-size-fits-all can fail</h3>
+      <div class="comparison-scroll" role="region" aria-labelledby="one-size-title" tabindex="0">
+        <table class="pathway-comparison" aria-labelledby="one-size-title">
+          <thead><tr><th scope="col">Field</th><th scope="col">Where the approach can fail</th><th scope="col">How Innovator 5.0 addresses it</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Engineering and robotics</th><td>A general-purpose robot can be costly or unreliable for a specific task.</td><td>Students define the task and operating conditions, then compare designs for cost and reliability in that setting.</td></tr>
+            <tr><th scope="row">Product and UX design</th><td>Features built for many audiences can bury the controls people need for everyday work.</td><td>Students co-design a prototype with a specific user group, observe them using it and simplify the steps that cause difficulty.</td></tr>
+            <tr><th scope="row">Research and policy</th><td>A recommendation can fail in another community when language, resources or local practices differ.</td><td>Students work with affected groups to identify local constraints and specify what needs testing before a recommendation is applied elsewhere.</td></tr>
+          </tbody>
+        </table>
       </div>
     </div>
   </section>
 
   <section id="pathways" aria-labelledby="pathways-title">
     <div class="home-wrap">
-      <div class="section-heading"><div><h2 id="pathways-title">Two pathways.<br>A shared commitment to your growth.</h2></div></div>
+      <h2 id="pathways-title">Choose your research stay</h2>
       <div class="pathway-grid">
-        <article class="pathway-card"><div class="pathway-top"><p class="duration">2–3 months</p><p class="pathway-tag">Short stay</p></div><h3>Focused Research Stay</h3><p>Build a well-defined contribution within a larger research question, with a realistic writing and learning plan from the beginning.</p><ul class="feature-list"><li>A scoped question and regular mentor feedback</li><li>Literature synthesis, modelling, simulation or analysis using existing evidence</li><li>A research report and a manuscript-ready contribution</li><li>A presentation and an individually documented contribution</li><li>A plan for suitable design competitions and academic connections</li></ul><p class="card-note">A focused study can support a submission when the evidence and contribution are ready. A clear, credible result is the first goal.</p></article>
-        <article class="pathway-card residency"><div class="pathway-top"><p class="duration">Over 3 months</p><p class="pathway-tag">Longer stay</p></div><h3>Research Residency</h3><p>Take ownership of a deeper research project, moving from a socially grounded question to a substantial scholarly contribution.</p><ul class="feature-list"><li>A research plan with milestones and individual learning goals</li><li>Deeper design, engineering and responsible evaluation</li><li>A manuscript targeting a leading conference or journal</li><li>Writing support, internal review and a revision plan</li><li>Competition entry preparation and relevant academic connections</li><li>Opportunities to practise research leadership and communicate your work</li></ul><p class="card-note">Duration and milestones are agreed around the project. Authorship reflects actual intellectual and writing contributions.</p></article>
+        <article class="pathway-card"><p class="duration">2&ndash;3 months</p><h3>Focused Research Stay</h3><p>Frame a new research direction around a need you identify with people. Generate ideas, build a low-fidelity prototype and run a pilot evaluation. You can use what you learn to prepare a design competition entry.</p><a class="pill primary" href="student-guide.html#pathway-comparison">Compare pathways</a></article>
+        <article class="pathway-card residency"><p class="duration">Over 3 months</p><h3>Research Residency</h3><p>Work with people to define a research question, generate ideas and pilot a low-fidelity prototype. Use their feedback to explore alternatives and refine your idea. Build and test successive prototypes with users, working towards a high-fidelity design and findings you can submit to a robotics conference or journal.</p><a class="pill primary" href="student-guide.html#pathway-comparison">Compare pathways</a></article>
       </div>
     </div>
   </section>
 
-  <section id="experience" aria-labelledby="experience-title"><div class="home-wrap">
-    <div class="section-heading"><div><h2 id="experience-title">A clear journey.<br>Room to make it your own.</h2></div><p>From your first question to your final presentation, learning and research move together. Explore an illustrative journey for each pathway.</p></div>
-    <div class="journey-tabs" role="tablist" aria-label="Research journey" hidden><button id="short-tab" role="tab" aria-controls="short-journey" aria-selected="true" type="button">Short stay · 2–3 months</button><button id="residency-tab" role="tab" aria-controls="residency-journey" aria-selected="false" tabindex="-1" type="button">Residency · over 3 months</button></div>
-    <div class="journey-panel" id="short-journey"><div class="journey-summary"><h3>A focused question.<br>A contribution that holds up.</h3><p>Illustrative 8-week journey. A two-month stay focuses on a defined question; a three-month stay allows more iteration and writing.</p></div><ol class="journey-phases"><li><span>Before arrival</span><h4>Shape your learning agreement</h4><p>Agree on a question, mentor, methods, outputs and the support you need.</p></li><li><span>Weeks 1–2</span><h4>Find the gap that matters</h4><p>Map existing evidence, define the social need and establish a realistic research plan.</p></li><li><span>Weeks 3–6</span><h4>Develop and challenge your ideas</h4><p>Analyse, model or simulate. Discuss progress and responsible choices with your mentor.</p></li><li><span>Weeks 7–8</span><h4>Make your contribution visible</h4><p>Write a focused report or manuscript contribution, present it and reflect on your development.</p></li></ol></div>
-    <div class="journey-panel" id="residency-journey"><div class="journey-summary"><h3>Lead a project.<br>Build a publication pathway.</h3><p>Illustrative 6-month journey. Longer stays have individually agreed milestones and a publication plan that follows the evidence.</p></div><ol class="journey-phases"><li><span>Before arrival</span><h4>Build your research agreement</h4><p>Clarify the question, supervision, ownership, resources and publication expectations.</p></li><li><span>Month 1</span><h4>Discover and define</h4><p>Develop a critical literature position, a credible gap and an evaluation strategy.</p></li><li><span>Months 2–4</span><h4>Develop and evaluate</h4><p>Compare alternatives, investigate limitations and lead regular research discussions.</p></li><li><span>Months 5–6</span><h4>Write, review and share</h4><p>Prepare a manuscript, receive internal review and plan submission, revision and next steps.</p></li></ol></div>
-    <div class="mentoring-band"><div><h3>Independence grows<br>with good support.</h3></div><div><strong>Weekly mentor conversation</strong><p>Discuss evidence, decisions and obstacles with a named research mentor.</p></div><div><strong>Research &amp; writing reviews</strong><p>Get specific feedback at agreed milestones and during manuscript development.</p></div><div><strong>Your learning agreement</strong><p>Set goals, access needs, workload and contributions together before the stay.</p></div></div>
-  </div></section>
 
-  <section id="learning" aria-labelledby="learning-title">
+
+
+
+
+
+  <section id="success-stories" aria-labelledby="stories-title" hidden>
     <div class="home-wrap">
-      <div class="section-heading"><div><h2 id="learning-title">More than technical training.</h2></div></div>
-      <div class="learning-grid">
-        <article><span class="domain-label">Science</span><h3>Ask. Investigate. Explain.</h3><p>Frame research questions, critically read the literature, choose appropriate methods and distinguish an interesting result from a defensible claim.</p></article>
-        <article><span class="domain-label">Engineering</span><h3>Build with understanding.</h3><p>Model, integrate and verify systems. Make reasoned trade-offs and document reproducibility, limitations and the evidence behind design decisions.</p></article>
-        <article><span class="domain-label">Design</span><h3>Start with people’s lives.</h3><p>Understand context through existing evidence, challenge assumptions and compare alternatives for accessibility, usefulness and meaningful human agency.</p></article>
-        <article><span class="domain-label">Responsibility</span><h3>Consider the consequences.</h3><p>Anticipate safety, inclusion, well-being and environmental implications. Turn reflection into project decisions and explicit limits on acceptable use.</p></article>
+      <h2 id="stories-title">Student project stories</h2>
+      <div id="story-carousel" role="region" aria-label="Student project stories">
+        <div id="story-slides">
+          <article class="student-story story-body">
+            <div class="story-image-slot"><span>System photo placeholder</span><strong>Gesture controller</strong></div>
+            <small class="story-sample">Sample story</small>
+            <h3>A controller you can put down</h3>
+            <blockquote><p>&ldquo;I reached up to steer the robot and it moved just as I was scratching my nose. That moment changed how I designed the controls.&rdquo;</p></blockquote>
+            <p class="story-outcome"><strong>Outcome</strong> &middot; The student added a deliberate start gesture, tested it with operators and published the findings in a robotics conference paper.</p>
+          </article>
+          <article class="student-story story-body">
+            <div class="story-image-slot"><span>System photo placeholder</span><strong>Desktop break companion</strong></div>
+            <small class="story-sample">Sample story</small>
+            <h3>A reminder with a snooze button</h3>
+            <blockquote><p>&ldquo;One student told me, &lsquo;I want the reminder. I just want to finish this paragraph first.&rsquo; That gave us a better design question.&rdquo;</p></blockquote>
+            <p class="story-outcome"><strong>Outcome</strong> &middot; The student built a tabletop break companion with a snooze control and submitted the prototype to a robot design competition.</p>
+          </article>
+          <article class="student-story story-body">
+            <div class="story-image-slot"><span>System photo placeholder</span><strong>Language practice robot</strong></div>
+            <small class="story-sample">Sample story</small>
+            <h3>Practice without interruption</h3>
+            <blockquote><p>&ldquo;When the robot corrected every mistake, our practice conversation kept falling apart. We tried saving the feedback until the end.&rdquo;</p></blockquote>
+            <p class="story-outcome"><strong>Outcome</strong> &middot; The student compared two feedback designs with language learners and presented their preferences in a human&ndash;robot interaction poster.</p>
+          </article>
+          <article class="student-story story-body">
+            <div class="story-image-slot"><span>System photo placeholder</span><strong>Workplace social robot</strong></div>
+            <small class="story-sample">Sample story</small>
+            <h3>An invitation you can decline</h3>
+            <blockquote><p>&ldquo;In our workshop, people disagreed about whether a robot should introduce them to a colleague. Everyone wanted an easy way to say no.&rdquo;</p></blockquote>
+            <p class="story-outcome"><strong>Outcome</strong> &middot; The student co-designed an invitation gesture with office workers and produced design guidelines for social robots in shared spaces.</p>
+          </article>
+          <article class="student-story story-body">
+            <div class="story-image-slot"><span>System photo placeholder</span><strong>Mobile shop assistant</strong></div>
+            <small class="story-sample">Sample story</small>
+            <h3>Finding a shelf without following a robot</h3>
+            <blockquote><p>&ldquo;I asked where the tea was. When the robot started moving, I realised that giving directions and offering to guide someone were two different tasks.&rdquo;</p></blockquote>
+            <p class="story-outcome"><strong>Outcome</strong> &middot; The student tested when a mobile robot should ask before moving and shared the evaluation scenarios and code in a public repository.</p>
+          </article>
+          <article class="student-story story-body">
+            <div class="story-image-slot"><span>System photo placeholder</span><strong>On-device gesture recogniser</strong></div>
+            <small class="story-sample">Sample story</small>
+            <h3>Keeping gestures on the device</h3>
+            <blockquote><p>&ldquo;A workshop participant asked where the camera footage went. I could show them the gesture controls, but I couldn&rsquo;t answer that question yet.&rdquo;</p></blockquote>
+            <p class="story-outcome"><strong>Outcome</strong> &middot; The student built an on-device gesture recogniser and documented how response time and privacy requirements shaped the final prototype.</p>
+          </article>
+        </div>
+        <div class="story-navigation" hidden>
+          <button class="pill" type="button" aria-controls="story-slides" aria-label="Previous story">Previous</button>
+          <span role="status"></span>
+          <button class="pill" type="button" aria-controls="story-slides" aria-label="Next story">Next</button>
+        </div>
       </div>
-      <div class="cross-cutting"><article><h3>Human–AI co-creation</h3><p>Use AI to explore, critique and create while retaining human judgment. Verify generated material, disclose assistance and remain accountable for your research.</p></article><article><h3>Leadership &amp; autonomy</h3><p>Own decisions, negotiate scope, coordinate work and communicate clearly. Mentors guide your development while you build confidence and independence.</p></article></div>
     </div>
   </section>
 
-  <section id="research" aria-labelledby="research-title">
-    <div class="home-wrap">
-      <div class="section-heading"><div><h2 id="research-title">Begin with a need.<br>Build a research contribution.</h2></div></div>
-      <div class="research-grid">
-        <article class="research-card"><img src="assets/images/inclusive-robotics.jpg" alt="Illustration of a person remotely guiding service robots" width="900" height="600" loading="lazy"><div class="research-card-body"><h3>Inclusive &amp; intuitive robotics</h3><p>How can teleoperation and collaboration reduce complexity while preserving human control?</p><p><strong>Possible approach</strong> Compare interaction concepts using published findings, task models and simulation.</p><p><strong>Research contribution</strong> An evidence-based design framework or a validated interaction method.</p></div></article>
-        <article class="research-card"><img src="assets/images/responsible-ai.jpg" alt="Illustration of people collaborating with AI-enabled robots" width="900" height="600" loading="lazy"><div class="research-card-body"><h3>Accountable AI &amp; human agency</h3><p>How can generative and agentic AI support decisions without obscuring uncertainty or responsibility?</p><p><strong>Possible approach</strong> Examine failure cases, published benchmarks and alternative oversight designs.</p><p><strong>Research contribution</strong> An evaluation method or design principles for meaningful human control.</p></div></article>
-        <article class="research-card"><img src="assets/images/sustainable-robotics.jpg" alt="Illustration of digital twins and robot simulation" width="900" height="600" loading="lazy"><div class="research-card-body"><h3>Physical AI within planetary boundaries</h3><p>When do automation and digital twins deliver benefits that justify their resource demands?</p><p><strong>Possible approach</strong> Explore energy, material and task trade-offs through existing evidence and models.</p><p><strong>Research contribution</strong> A transparent comparison method or resource-aware system design.</p></div></article>
-      </div>
-      <div class="evidence-policy"><h3>Research through existing evidence.</h3><p>Projects use published research, existing authorised resources, analytical methods, modelling and simulation. Research Residency design competition projects also include prototype experiments with real users. Routine data collection and labelling are generally outside the scope of a stay. When the research question requires them, they make up only a small part of the project. Participants contribute ideas, judgment and scholarship.</p></div>
-    </div>
-  </section>
 
-  <section id="outcomes" aria-labelledby="outcomes-title"><div class="home-wrap">
-    <div class="section-heading"><div><p class="kicker">Recognition through achievement</p><h2 id="outcomes-title">Your potential outcomes</h2></div></div>
-    <div class="recognition-grid"><article><span class="recognition-label">Research visibility</span><h3>Publish a contribution<br>that matters.</h3><p>Develop research for a leading conference or journal, with mentoring on positioning, evidence, writing and revision. Build a contribution you can describe in an academic CV.</p></article><article><span class="recognition-label">Design in the world</span><h3>Take your ideas<br>into competition.</h3><p>Prepare for suitable design competitions and social innovation challenges. Communicate the problem, your design rationale and its value for people and the planet.</p></article><article><span class="recognition-label">Your academic future</span><h3>Connect with professors.<br>Explore a master’s in Japan.</h3><p>Develop a clear research direction and seek relevant academic conversations with professors at Japanese universities. Prepare to approach a potential supervisor with meaningful work to discuss.</p></article></div>
-  </div></section>
-
-  <section id="publications" aria-labelledby="publications-title"><div class="home-wrap">
-    <div class="section-heading"><div><p class="kicker">Research contributions</p><h2 id="publications-title">PUBLICATIONS</h2></div></div>
-    <div class="publication-showcase">
-      <!-- PUBLICATION: replace the bracketed fields. Set data-publication-url to the paper's DOI, publisher URL or local PDF path. Duplicate this article for more entries. -->
-      <article class="publication-entry" data-publication-url="">
-        <div class="publication-entry-meta"><span class="publication-kind">Journal article</span><span>[Year]</span></div>
-        <h3>[Title of the journal article]</h3><p class="publication-authors">[Author names in publication order]</p><p class="publication-venue">[Journal name, volume, issue and pages]</p><p class="publication-description">[A short description of the research question and its contribution to people-centric AI or robotics.]</p>
-        <div class="publication-entry-footer"><span class="publication-link-pending">Publication link to add</span><a class="text-link publication-link" hidden>Read publication</a></div>
-      </article>
-      <article class="publication-entry" data-publication-url="">
-        <div class="publication-entry-meta"><span class="publication-kind">Conference paper</span><span>[Year]</span></div>
-        <h3>[Title of the conference paper]</h3><p class="publication-authors">[Author names in publication order]</p><p class="publication-venue">[Conference name, location and proceedings details]</p><p class="publication-description">[A short description of the research contribution and the participant’s role in the work.]</p>
-        <div class="publication-entry-footer"><span class="publication-link-pending">Publication link to add</span><a class="text-link publication-link" hidden>Read publication</a></div>
-      </article>
-    </div>
-  </div></section>
-
-  <section id="success-stories" aria-labelledby="stories-title"><div class="home-wrap">
-    <div class="section-heading"><div><p class="kicker">Student voices</p><h2 id="stories-title">SUCCESS STORIES</h2></div></div>
-    <div class="student-stories-grid">
-      <!-- VIDEO STORY: set data-media-src to a video path/URL, data-media-poster to an optional poster image, and data-media-captions to an optional English .vtt caption file. Leave empty to keep the template. -->
-      <article class="student-story story-featured" data-media-kind="video" data-media-src="" data-media-poster="" data-media-captions="" data-media-alt="[Student name] shares their research experience">
-        <div class="story-media"><div class="story-placeholder"><svg viewBox="0 0 64 48" aria-hidden="true" focusable="false"><rect x="3" y="3" width="58" height="42" rx="8"/><path d="m27 16 14 8-14 8z"/></svg><strong>Student video</strong><span>Video and poster image to add</span></div></div>
-        <div class="story-body"><p class="story-theme">[Research or project title]</p><blockquote><p>“[Add the student’s exact quote about their research experience here.]”</p></blockquote><div class="story-credit"><strong>[Student name]</strong><span>[Country]</span></div><p class="story-outcome">[Publication, design competition or academic next step]</p></div>
-      </article>
-      <!-- PHOTO STORY: set data-media-src to the photo path/URL and replace data-media-alt with a meaningful image description. Update the quote, name and country below. -->
-      <article class="student-story" data-media-kind="image" data-media-src="" data-media-alt="[Describe the student or their project photograph]">
-        <div class="story-media"><div class="story-placeholder"><svg viewBox="0 0 64 48" aria-hidden="true" focusable="false"><rect x="3" y="3" width="58" height="42" rx="8"/><circle cx="22" cy="16" r="4"/><path d="m7 38 15-14 10 9 11-15 14 20"/></svg><strong>Student photograph</strong><span>Image to add</span></div></div>
-        <div class="story-body"><p class="story-theme">[Design challenge or achievement]</p><blockquote><p>“[Add the student’s exact opinion about developing and sharing their ideas.]”</p></blockquote><div class="story-credit"><strong>[Student name]</strong><span>[Country]</span></div><p class="story-outcome">[Design competition or project outcome]</p></div>
-      </article>
-      <article class="student-story" data-media-kind="image" data-media-src="" data-media-alt="[Describe the student or their research photograph]">
-        <div class="story-media"><div class="story-placeholder"><svg viewBox="0 0 64 48" aria-hidden="true" focusable="false"><rect x="3" y="3" width="58" height="42" rx="8"/><circle cx="22" cy="16" r="4"/><path d="m7 38 15-14 10 9 11-15 14 20"/></svg><strong>Student photograph</strong><span>Image to add</span></div></div>
-        <div class="story-body"><p class="story-theme">[Academic connection or next step]</p><blockquote><p>“[Add the student’s exact quote about the people, ideas or opportunities they encountered.]”</p></blockquote><div class="story-credit"><strong>[Student name]</strong><span>[Country]</span></div><p class="story-outcome">[Research collaboration or graduate-study next step]</p></div>
-      </article>
-      <article class="student-story story-featured" data-media-kind="video" data-media-src="" data-media-poster="" data-media-captions="" data-media-alt="[Student name] reflects on their learning and research">
-        <div class="story-media"><div class="story-placeholder"><svg viewBox="0 0 64 48" aria-hidden="true" focusable="false"><rect x="3" y="3" width="58" height="42" rx="8"/><path d="m27 16 14 8-14 8z"/></svg><strong>Student video</strong><span>Video and poster image to add</span></div></div>
-        <div class="story-body"><p class="story-theme">[Research journey or personal development]</p><blockquote><p>“[Add the student’s exact quote about their learning, research contribution and future plans.]”</p></blockquote><div class="story-credit"><strong>[Student name]</strong><span>[Country]</span></div><p class="story-outcome">[Publication, competition or academic next step]</p></div>
-      </article>
-    </div>
-  </div></section>
-
-  <section id="framework-history" aria-labelledby="history-title">
-    <div class="home-wrap">
-      <div class="section-heading"><div><h2 id="history-title">How Innovator 5.0<br>took shape.</h2></div></div>
-      <ol class="framework-timeline">
-        <li><p class="timeline-date"><time datetime="2024-09">September 2024</time></p><div class="timeline-entry"><h3>The idea begins with Ignacio and Carlos</h3><p>The initial idea for Innovator 5.0 took shape through work with two students, Ignacio and Carlos.</p></div></li>
-        <li><p class="timeline-date"><time datetime="2025-02">February 2025</time></p><div class="timeline-entry"><h3>The initial framework proposal is completed</h3><p>Developed throughout 2024 and early 2025, the first proposal brought the emerging ideas together into the initial Innovator 5.0 framework.</p></div></li>
-        <li><p class="timeline-date"><time datetime="2025-04">April</time>–<time datetime="2025-12">December 2025</time></p><div class="timeline-entry"><h3>A second generation puts the framework into practice</h3><p>The framework was applied with a second cohort of seven students, informing its continued development through their research experiences.</p></div></li>
-        <li><p class="timeline-date"><time datetime="2025-07">July 2025</time></p><div class="timeline-entry"><h3>TeleSign and Axobotl reach IEEE ARSO</h3><p>Research developed through the initial Innovator 5.0 experience was presented at IEEE ARSO 2025, including TeleSign and the Axobotl social-robot study.</p><div class="timeline-links"><a class="text-link" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=2usIS0EAAAAJ&amp;citation_for_view=2usIS0EAAAAJ:ns9cj8rnVeAC">TeleSign paper</a><a class="text-link" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=2usIS0EAAAAJ&amp;citation_for_view=2usIS0EAAAAJ:O3NaXMp0MMsC">Robots for Well-being paper</a></div></div></li>
-        <li><p class="timeline-date"><time datetime="2026-03-12">12 March 2026</time></p><div class="timeline-entry"><h3>Responsible Agentic Robotics takes shape</h3><p>The concept of Responsible Agentic Robotics emerged within this research journey, extending the focus on responsibility to agentic robotic systems.</p></div></li>
-        <li><p class="timeline-date">During <time datetime="2026">2026</time></p><div class="timeline-entry"><h3>A broader people-centric direction emerges</h3><p>People-centric AI and robotics emerged as a central direction in the programme’s development, placing people and societal value at the heart of technological progress.</p></div></li>
-        <li><p class="timeline-date"><time datetime="2026-07">July</time>–<time datetime="2026-12">December 2026</time></p><div class="timeline-entry"><h3>The third generation continues the research journey</h3><p>A third generation takes part from July to December 2026, continuing the application and development of the Innovator 5.0 framework.</p></div></li>
-        <li><p class="timeline-date"><time datetime="2026-11-06">6 November 2026</time></p><div class="timeline-entry"><h3>The Innovator 5.0 framework article is published</h3><p>Enrique Coronado’s article, <em>Innovator 5.0: Integrating Design Thinking and Responsible Innovation into AI and Robotics Research Environments for Industry 5.0 and Society 5.0</em>, is published in <em>Education Sciences</em>, documenting the framework and its application in international AI and robotics research internships.</p><div class="timeline-links"><a class="text-link" href="https://www.mdpi.com/2227-7102/16/11/1886">Read the Innovator 5.0 article</a></div></div></li>
-        <li><p class="timeline-date"><time datetime="2026-12">December 2026</time><span class="timeline-status">Scheduled</span></p><div class="timeline-entry"><h3>Three articles scheduled for IEEE ISR/SIAS 2026</h3><p>Three research articles—<strong>MRTWIn</strong>, <strong>MANGO</strong>, and <strong>Occupancy-Aware Teleoperation</strong>—are scheduled to be presented at IEEE ISR/SIAS 2026, taking place on 2–4 December in Osaka, Japan.</p><div class="timeline-links"><a class="text-link" href="https://isr2026.github.io/">IEEE ISR/SIAS 2026</a></div></div></li>
-        <li><p class="timeline-date"><time datetime="2027-03">March 2027</time> <span class="timeline-status">Planned</span></p><div class="timeline-entry"><h3>The fourth generation begins as an international programme</h3><p>The fourth generation is planned to begin under the name <strong>Innovator 5.0: Sustainable &amp; People-Centric AI and Robotics Research &amp; Innovation International Program</strong>.</p></div></li>
-      </ol>
-    </div>
-  </section>
 
 
 </main>
-<footer class="site-footer"><div class="home-wrap"><div class="footer-top"><div><a class="footer-name" href="#home">INNOVATOR 5.0</a><p class="footer-caption">Sustainable &amp; People-Centric AI and Robotics Research &amp; Innovation Program</p><p class="footer-affiliation">A programme proposal connected to HEART<br>Integrated Research Center for Wellbeing · AIST · Odaiba</p></div></div><div class="footer-bottom"><p class="copyright">Research with purpose. Grow with agency.</p><a class="footer-about" href="#home">Back to top</a></div></div></footer>
+<footer class="site-footer"><div class="home-wrap"><div class="footer-top"><div><a class="footer-name" href="#home">INNOVATOR 5.0</a><p class="footer-caption">Sustainable &amp; People-Centric AI and Robotics Research &amp; Innovation Program</p><p class="footer-affiliation">HEART<br>Integrated Research Center for Wellbeing · AIST · Odaiba</p></div></div><div class="footer-bottom"><p class="copyright">Research with purpose. Grow with agency.</p><a class="footer-about" href="#home">Back to top</a></div></div></footer>
 </body>
 </html>
